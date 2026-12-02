@@ -2,6 +2,12 @@
 
 Веб-приложение для игры в «Алиас» на время, написанное на **Java 17** и **Spring Boot**.
 
+## 🚀 Демо-версия (Live Demo)
+
+Попробовать игру онлайн можно здесь: **[Открыть Alias на Render](https://alias-web.onrender.com/)**  
+*(Примечание: так как приложение размещено на бесплатном тарифе Render, первый запуск сервера после простоя может занять 30–50 секунд).*
+
+
 ## Стек технологий
 - **Backend:** Java 17, Spring Boot 3.4 (Spring Web / REST API)
 - **Frontend:** HTML5, CSS3 (стиль GitHub Primer Light), Vanilla JavaScript
